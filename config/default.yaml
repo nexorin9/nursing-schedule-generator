@@ -1,0 +1,78 @@
+name: 默认配置
+description: 护理排班生成器默认配置
+
+order_types:
+  Q4H:
+    interval_hours: 4
+    priority_window_minutes: 30
+    description: 每4小时执行
+  Q6H:
+    interval_hours: 6
+    priority_window_minutes: 30
+    description: 每6小时执行
+  Q8H:
+    interval_hours: 8
+    priority_window_minutes: 30
+    description: 每8小时执行
+  Q12H:
+    interval_hours: 12
+    priority_window_minutes: 30
+    description: 每12小时执行
+  BID:
+    interval_hours: 12
+    priority_window_minutes: 60
+    description: 每日2次
+  TID:
+    interval_hours: 8
+    priority_window_minutes: 60
+    description: 每日3次
+  QD:
+    interval_hours: 24
+    priority_window_minutes: 120
+    description: 每日1次
+
+mutual_exclusion_groups:
+  - name: 同类注射
+    orders:
+      - 胰岛素
+      - 静脉输液
+  - name: 同类口服
+    orders:
+      - 口服药A
+      - 口服药B
+
+workload_balance:
+  enabled: true
+  tolerance: 2
+
+shift_preferences:
+  enabled: false
+  nurse_preferences: {}
+
+shifts:
+  - type: day
+    start_time: "08:00"
+    end_time: "16:00"
+    handover_time: "16:00"
+  - type: evening
+    start_time: "16:00"
+    end_time: "00:00"
+    handover_time: "00:00"
+  - type: night
+    start_time: "00:00"
+    end_time: "08:00"
+    handover_time: "08:00"
+
+handover_points:
+  - time: "16:00"
+    from_shift: day
+    to_shift: evening
+    description: 白班→小夜班
+  - time: "00:00"
+    from_shift: evening
+    to_shift: night
+    description: 小夜班→大夜班
+  - time: "08:00"
+    from_shift: night
+    to_shift: day
+    description: 大夜班→白班

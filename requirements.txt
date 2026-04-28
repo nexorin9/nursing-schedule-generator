@@ -1,0 +1,6 @@
+or-tools>=9.4.0
+rich>=13.0.0
+pyyaml>=6.0
+pytest>=7.0.0
+pytest-cov>=4.0.0
+click>=8.0.0

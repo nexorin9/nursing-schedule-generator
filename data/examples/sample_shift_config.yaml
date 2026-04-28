@@ -1,0 +1,27 @@
+name: 8小时三班倒
+shifts:
+  - type: day
+    start_time: "08:00"
+    end_time: "16:00"
+    handover_time: "16:00"
+  - type: evening
+    start_time: "16:00"
+    end_time: "00:00"
+    handover_time: "00:00"
+  - type: night
+    start_time: "00:00"
+    end_time: "08:00"
+    handover_time: "08:00"
+handover_points:
+  - time: "16:00"
+    from_shift: day
+    to_shift: evening
+    description: 白班→小夜班
+  - time: "00:00"
+    from_shift: evening
+    to_shift: night
+    description: 小夜班→大夜班
+  - time: "08:00"
+    from_shift: night
+    to_shift: day
+    description: 大夜班→白班

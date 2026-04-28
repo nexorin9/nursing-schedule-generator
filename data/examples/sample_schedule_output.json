@@ -1,0 +1,67 @@
+{
+  "schedule_name": "示例排班输出",
+  "generated_at": "2026-04-28T00:00:00",
+  "config": {
+    "shift_config": "8小时三班倒",
+    "days": 3
+  },
+  "slots": [
+    {"order_id": "O00101", "nurse_id": "N001", "patient_id": "P001", "execution_time": "08:30", "duration_minutes": 15},
+    {"order_id": "O00102", "nurse_id": "N001", "patient_id": "P001", "execution_time": "08:45", "duration_minutes": 15},
+    {"order_id": "O00103", "nurse_id": "N004", "patient_id": "P001", "execution_time": "16:30", "duration_minutes": 15},
+    {"order_id": "O00201", "nurse_id": "N002", "patient_id": "P002", "execution_time": "08:00", "duration_minutes": 30},
+    {"order_id": "O00202", "nurse_id": "N001", "patient_id": "P002", "execution_time": "09:00", "duration_minutes": 15},
+    {"order_id": "O00203", "nurse_id": "N004", "patient_id": "P002", "execution_time": "20:30", "duration_minutes": 15},
+    {"order_id": "O00204", "nurse_id": "N002", "patient_id": "P002", "execution_time": "16:00", "duration_minutes": 15},
+    {"order_id": "O00205", "nurse_id": "N005", "patient_id": "P002", "execution_time": "21:00", "duration_minutes": 30},
+    {"order_id": "O00301", "nurse_id": "N001", "patient_id": "P003", "execution_time": "07:30", "duration_minutes": 15},
+    {"order_id": "O00302", "nurse_id": "N001", "patient_id": "P003", "execution_time": "09:00", "duration_minutes": 30},
+    {"order_id": "O00303", "nurse_id": "N004", "patient_id": "P003", "execution_time": "20:00", "duration_minutes": 30},
+    {"order_id": "O00304", "nurse_id": "N001", "patient_id": "P003", "execution_time": "09:30", "duration_minutes": 30},
+    {"order_id": "O00401", "nurse_id": "N004", "patient_id": "P004", "execution_time": "08:30", "duration_minutes": 15},
+    {"order_id": "O00402", "nurse_id": "N001", "patient_id": "P004", "execution_time": "09:00", "duration_minutes": 15},
+    {"order_id": "O00403", "nurse_id": "N005", "patient_id": "P004", "execution_time": "16:30", "duration_minutes": 30},
+    {"order_id": "O00404", "nurse_id": "N004", "patient_id": "P004", "execution_time": "08:00", "duration_minutes": 15},
+    {"order_id": "O00405", "nurse_id": "N005", "patient_id": "P004", "execution_time": "16:00", "duration_minutes": 15},
+    {"order_id": "O00501", "nurse_id": "N004", "patient_id": "P005", "execution_time": "08:00", "duration_minutes": 30},
+    {"order_id": "O00502", "nurse_id": "N001", "patient_id": "P005", "execution_time": "09:00", "duration_minutes": 15},
+    {"order_id": "O00503", "nurse_id": "N003", "patient_id": "P005", "execution_time": "14:30", "duration_minutes": 30},
+    {"order_id": "O00504", "nurse_id": "N004", "patient_id": "P005", "execution_time": "20:00", "duration_minutes": 30},
+    {"order_id": "O00601", "nurse_id": "N004", "patient_id": "P006", "execution_time": "08:00", "duration_minutes": 15},
+    {"order_id": "O00602", "nurse_id": "N001", "patient_id": "P006", "execution_time": "09:00", "duration_minutes": 30},
+    {"order_id": "O00603", "nurse_id": "N005", "patient_id": "P006", "execution_time": "20:30", "duration_minutes": 15},
+    {"order_id": "O00701", "nurse_id": "N001", "patient_id": "P007", "execution_time": "08:30", "duration_minutes": 30},
+    {"order_id": "O00702", "nurse_id": "N001", "patient_id": "P007", "execution_time": "09:00", "duration_minutes": 15},
+    {"order_id": "O00703", "nurse_id": "N004", "patient_id": "P007", "execution_time": "08:00", "duration_minutes": 15},
+    {"order_id": "O00704", "nurse_id": "N001", "patient_id": "P007", "execution_time": "09:30", "duration_minutes": 30},
+    {"order_id": "O00705", "nurse_id": "N005", "patient_id": "P007", "execution_time": "16:30", "duration_minutes": 30},
+    {"order_id": "O00801", "nurse_id": "N004", "patient_id": "P008", "execution_time": "08:00", "duration_minutes": 15},
+    {"order_id": "O00802", "nurse_id": "N001", "patient_id": "P008", "execution_time": "09:00", "duration_minutes": 15},
+    {"order_id": "O00803", "nurse_id": "N002", "patient_id": "P008", "execution_time": "12:30", "duration_minutes": 15},
+    {"order_id": "O00804", "nurse_id": "N003", "patient_id": "P008", "execution_time": "14:30", "duration_minutes": 30},
+    {"order_id": "O00901", "nurse_id": "N004", "patient_id": "P009", "execution_time": "08:00", "duration_minutes": 15},
+    {"order_id": "O00902", "nurse_id": "N001", "patient_id": "P009", "execution_time": "08:30", "duration_minutes": 30},
+    {"order_id": "O00903", "nurse_id": "N005", "patient_id": "P009", "execution_time": "20:30", "duration_minutes": 30},
+    {"order_id": "O00904", "nurse_id": "N004", "patient_id": "P009", "execution_time": "20:00", "duration_minutes": 30},
+    {"order_id": "O01001", "nurse_id": "N004", "patient_id": "P010", "execution_time": "08:00", "duration_minutes": 30},
+    {"order_id": "O01002", "nurse_id": "N001", "patient_id": "P010", "execution_time": "09:00", "duration_minutes": 15},
+    {"order_id": "O01003", "nurse_id": "N003", "patient_id": "P010", "execution_time": "14:30", "duration_minutes": 30},
+    {"order_id": "O01004", "nurse_id": "N004", "patient_id": "P010", "execution_time": "08:30", "duration_minutes": 15},
+    {"order_id": "O01005", "nurse_id": "N004", "patient_id": "P010", "execution_time": "16:00", "duration_minutes": 15}
+  ],
+  "statistics": {
+    "total_slots": 42,
+    "by_nurse": {
+      "N001": 12,
+      "N002": 3,
+      "N003": 3,
+      "N004": 14,
+      "N005": 6
+    },
+    "by_shift": {
+      "day": 28,
+      "evening": 8,
+      "night": 6
+    }
+  }
+}

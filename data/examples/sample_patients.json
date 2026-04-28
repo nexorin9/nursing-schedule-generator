@@ -1,0 +1,82 @@
+[
+  {
+    "id": "P001",
+    "name": "王丽",
+    "age": 58,
+    "gender": "女",
+    "station_id": "S001",
+    "bed_number": 1
+  },
+  {
+    "id": "P002",
+    "name": "李明",
+    "age": 65,
+    "gender": "男",
+    "station_id": "S001",
+    "bed_number": 2
+  },
+  {
+    "id": "P003",
+    "name": "张华",
+    "age": 72,
+    "gender": "男",
+    "station_id": "S001",
+    "bed_number": 3
+  },
+  {
+    "id": "P004",
+    "name": "刘芳",
+    "age": 45,
+    "gender": "女",
+    "station_id": "S001",
+    "bed_number": 4
+  },
+  {
+    "id": "P005",
+    "name": "陈静",
+    "age": 38,
+    "gender": "女",
+    "station_id": "S001",
+    "bed_number": 5
+  },
+  {
+    "id": "P006",
+    "name": "杨强",
+    "age": 55,
+    "gender": "男",
+    "station_id": "S001",
+    "bed_number": 6
+  },
+  {
+    "id": "P007",
+    "name": "赵军",
+    "age": 68,
+    "gender": "男",
+    "station_id": "S001",
+    "bed_number": 7
+  },
+  {
+    "id": "P008",
+    "name": "周敏",
+    "age": 50,
+    "gender": "女",
+    "station_id": "S001",
+    "bed_number": 8
+  },
+  {
+    "id": "P009",
+    "name": "吴磊",
+    "age": 62,
+    "gender": "男",
+    "station_id": "S001",
+    "bed_number": 9
+  },
+  {
+    "id": "P010",
+    "name": "徐红",
+    "age": 47,
+    "gender": "女",
+    "station_id": "S001",
+    "bed_number": 10
+  }
+]
